@@ -1,0 +1,18 @@
+{
+  "extends": "../tsconfig.json", 
+  "compilerOptions": {
+    "outDir": "../dist/shared",
+    "noEmit": false,
+    "target": "ES2022",
+    "module": "ESNext",
+    "declaration": true,
+    "declarationMap": true
+  },
+  "include": [
+    "./**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "../dist"
+  ]
+}
